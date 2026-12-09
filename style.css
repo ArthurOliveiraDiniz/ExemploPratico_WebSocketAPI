@@ -1,0 +1,178 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+
+    border-radius: 15px;
+    overflow: hidden;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.cabecalho {
+    background: #2563eb;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+.cabecalho h1 {
+    margin-bottom: 8px;
+}
+
+.identificacao {
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.identificacao label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+
+    border: 1px solid #ccc;
+    border-radius: 7px;
+
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #2563eb;
+}
+
+button {
+    padding: 12px 18px;
+
+    background: #2563eb;
+    color: white;
+
+    border: none;
+    border-radius: 7px;
+
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover:not(:disabled) {
+    background: #1d4ed8;
+}
+
+button:disabled {
+    background: #9ca3af;
+    cursor: not-allowed;
+}
+
+#conectar {
+    width: 100%;
+    margin-top: 12px;
+}
+
+#status {
+    margin-top: 12px;
+    font-size: 13px;
+    color: #dc2626;
+}
+
+.chat {
+    padding: 20px;
+}
+
+.mensagens {
+    height: 300px;
+    overflow-y: auto;
+
+    background: #f8fafc;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+
+    padding: 15px;
+    margin-bottom: 15px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.aviso {
+    color: #777;
+    text-align: center;
+    font-size: 13px;
+}
+
+.balao {
+    background: #dbeafe;
+    padding: 10px;
+    border-radius: 8px;
+
+    max-width: 90%;
+    overflow-wrap: anywhere;
+}
+
+.nome {
+    font-weight: bold;
+    color: #1d4ed8;
+    font-size: 13px;
+}
+
+.conteudo {
+    margin-top: 5px;
+    color: #222;
+}
+
+.horario {
+    display: block;
+    margin-top: 5px;
+
+    text-align: right;
+    color: #777;
+    font-size: 11px;
+}
+
+#formulario {
+    display: flex;
+    gap: 8px;
+}
+
+#formulario input {
+    flex: 1;
+    min-width: 0;
+}
+
+@media (max-width: 400px) {
+    .mensagens {
+        height: 250px;
+    }
+
+    #formulario {
+        flex-direction: column;
+    }
+
+    #formulario button {
+        width: 100%;
+    }
+}

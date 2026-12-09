@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chat em Tempo Real</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="cabecalho">
+            <h1>Chat WebSocket</h1>
+            <p>Converse em tempo real!</p>
+        </header>
+
+        <section class="identificacao">
+            <label for="usuario">Seu nome:</label>
+
+            <input
+                type="text"
+                id="usuario"
+                placeholder="Digite seu nome"
+                maxlength="20"
+            >
+
+            <button id="conectar">
+                Conectar ao chat
+            </button>
+
+            <p id="status">Desconectado</p>
+        </section>
+
+        <section class="chat">
+
+            <div id="mensagens" class="mensagens">
+                <p class="aviso">
+                    As mensagens aparecerão aqui.
+                </p>
+            </div>
+
+            <form id="formulario">
+
+                <input
+                    type="text"
+                    id="texto"
+                    placeholder="Digite sua mensagem..."
+                    maxlength="500"
+                    autocomplete="off"
+                    disabled
+                >
+
+                <button type="submit" id="enviar" disabled>
+                    Enviar
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
